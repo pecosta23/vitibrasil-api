@@ -1,4 +1,4 @@
-# 🧠 Projeto TechChallange - Fase 1
+# 🍷 VitiBrasil API — FIAP Tech Challenge, Fase 1
 
 ## ✅ Sobre
 
@@ -38,7 +38,7 @@ https://techchallengefase1-1.onrender.com/docs
 #### 1. Clone o repositório
 No terminal, execute os comandos:
 ```bash
-git clone https://github.com/pecosta23/TechChallengeFase1
+git clone https://github.com/pecosta23/vitibrasil-api
 cd TechChallengeFase1
 ```
 
@@ -55,7 +55,7 @@ No terminal, execute os comandos:
 #### 3. Execute o servidor localmente
 Acesse a pasta app/ e rode no terminal o uvicorn
 ```bash
-cd TechChallengeFase1/app
+cd app
 gunicorn -k uvicorn.workers.UvicornWorker main:app --bind 0.0.0.0:10000s
 ```
 
